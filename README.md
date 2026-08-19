@@ -1,3 +1,5 @@
+
+
 # Deso + Unity = Desonity
 
 A Unity3D package for interacting with the DeSo blockchain 💎
@@ -69,7 +71,7 @@ StartCoroutine(nft.getSingleNft(
 ```cs
 var nft = new Desonity.Nft(readerKey);
 
-StartCoroutine(profile.getNftsForUser(
+StartCoroutine(nft.getNftsForUser(
     UserPublicKeyBase58Check: "a deso public key",
     onComplete: s => { Debug.Log(s); }
 ));
